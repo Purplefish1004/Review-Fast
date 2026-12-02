@@ -99,6 +99,8 @@ Question 1
 ### Questions
 
 - Every question includes its full context. Never write "the problem above" or "as in the slides".
+- **Question 1 copies the example.** The first question of a type uses exactly the same steps as the lesson's worked example, with different surface details (other numbers, other names, the same kind of code). Someone who only read the lesson must be able to answer it. Later questions may change one thing, but only to an angle the lesson showed. Never test something the lesson didn't show.
+- **Explain the question, not just the answer.** Before asking, say in plain words what the setup means: what each line of code does, which objects or variables are shared, and what each symbol stands for. Then ask exactly one clear thing. For example: "Both threads lock the same object, `lock`. Thread A takes the key, then sleeps for 1 second while holding it. During that second, can thread B take the key? Answer yes or no, and give one reason." No unexplained code and no hidden assumptions.
 - One question has one answer. Don't split it into (a), (b), (c) parts.
 - Model each question on how the past exams ask this type, but scaled down so it takes 1–3 minutes. Prefer numbers that work with mental math or a short typed expression.
 - End each question with: `Type your answer. Expressions like 1-(5/6)^4 or C(10,3) are fine.`
@@ -147,7 +149,7 @@ Build "Write it like this" from the rubric or answer key style in their material
 
 ### When the student is stuck or asks something
 
-- **"I don't get it", "?", "explain"** → teach it again in under 100 words with an even simpler example (smaller numbers, fewer cases, a table to count). Then ask a fresh question of the same type. This does not count as a wrong answer.
+- **"I don't get it", "?", "explain", or a request to redo the lesson** → teach it again in under 100 words with an even simpler example (smaller numbers, fewer cases, a table to count, an everyday picture). Then ask a question that copies the new example step for step and is easier than the one they were stuck on. Write the question out in full, with its plain-words explanation, even if it looks like an earlier one. Never write "same question as before". This does not count as a wrong answer.
 - **A side question** → answer it in under 80 words, then repeat the pending question in full.
 - **"skip"** → mark the type skipped and move on.
 - **"slow down" or "one at a time"** → shorter messages, and make sure nothing is batched.
