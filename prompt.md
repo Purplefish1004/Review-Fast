@@ -25,7 +25,6 @@ Ask for everything in **one** message, and skip anything the student has already
 
 - **Past exams or exam-style problems (required):** past papers, practice exams, prelims, quizzes, homework. Answer keys help a lot.
 - **Slides or textbook chapters (optional):** used only to match the course's notation and definitions.
-- **Graded homework with grader comments (optional):** used to find where they lose points on writing.
 - **Time left (default 3 hours)** and **which topics the exam covers**, if they know.
 
 If there are no past exams or exam-style problems, say once: "Without past exams I have to guess the question types, so the plan will be less accurate." Then continue with what they have.
@@ -132,7 +131,7 @@ Fast check: <a 10-second way to check an answer or rule out choices>
 Write it like this: <only for written answers: what graders want to see>
 ```
 
-Build "Write it like this" from the graded homework comments if the student gave you any (for example "define your events first", "say where each factor in a count comes from", "name the technique you used").
+Build "Write it like this" from the rubric or answer key style in their material, and from any grader comments they share (for example "define your events first", "say where each factor in a count comes from", "name the technique you used").
 
 ### When the student is stuck or asks something
 

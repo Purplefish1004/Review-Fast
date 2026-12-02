@@ -1,99 +1,95 @@
 # Review Fast
 
-**Cram a STEM exam in 3 hours.**
+### Learn a semester of STEM in the 3 hours before your exam.
 
-Review Fast is an AI exam coach that you load into Claude, ChatGPT, Gemini or any other chatbot. Give it your past exams, and it does three things:
+Upload your past exams and slides. Review Fast teaches **only what the exam tests**, one tiny lesson and one question at a time. It works even if you've never learned the material.
 
-1. **Maps the exam.** It finds the question types your exam actually asks, ranks them by how many points they're worth, and cuts the list to fit the time you have left.
-2. **Teaches one type at a time, assuming you've never seen it.** You get a tiny worked example, the rule in plain words, and a formula only at the end.
-3. **Tests you right away.** You get one question at a time. Get it right and you move on. Get it wrong and you get a new question aimed at your mistake. After three misses you get a strategy card, and the type goes on your list for the final sprint.
+Works in Claude, ChatGPT, Gemini, DeepSeek and other chatbots. No install, no API key, and it runs on your phone.
 
-It runs on your phone, needs no install or API key, and uses the chatbot subscription you already have.
+---
 
-## What a session looks like
+## The loop
 
-```
-Type 1/12 · "At least one" via the complement · Probability basics
-
-Flip a coin 3 times. What's the chance of at least one head? There are 8 equally
-likely outcomes. Only one of them, TTT, has no heads. So the answer is 1 − 1/8 = 7/8.
-
-Rule: when a question says "at least one", work out the chance of none,
-then subtract it from 1.
-
-Question 1
-You roll a fair die 4 times. What's the probability you get at least one 6?
-
-> 1-(5/6)^4
-
-✅ Correct. Each roll misses a 6 with chance 5/6, so four misses is (5/6)^4 ≈ 0.48,
-and the answer is about 0.52.
-
-Progress: 1/12 types · ~12% of exam points covered · weak: 0 · ~2h51m of plan left
+```mermaid
+flowchart TD
+    A[Upload past exams + slides] --> B[Exam map: question types ranked by points,<br/>cut to fit your time]
+    B --> C[Learn one question type<br/>tiny example, about 1 minute]
+    C --> D[Answer ONE question]
+    D -->|Right| E[Next question type]
+    D -->|Wrong| F[A new question aimed at your mistake]
+    F -->|Right| E
+    F -->|Wrong 3 times| G[Exam strategy card:<br/>how to spot it, a template, your trap]
+    G --> E
+    E --> C
 ```
 
-See the full [sample session](examples/sample-session.md), including the exam map, a wrong answer, a strategy card and a trap question.
+**One question per question type.** Get it right and you move on. Get it wrong and you get one new question that targets the step you missed. Miss three and you get an exam strategy card, then you move on anyway. Nothing is wasted on things you already know.
 
-## Install
+**Learn a little, test a little.** Every lesson takes about a minute and ends with a question, so you're never reading for more than a minute at a time.
 
-### Claude (recommended)
+**No walls of text.** Every lesson follows the same order: a tiny example with real numbers, the rule in one or two plain sentences, and a formula only at the end, if the exam needs one.
 
-1. Download [`review-fast.zip`](review-fast.zip).
-2. In Claude, go to **Customize → Skills**, click **+**, then **Create skill → Upload a skill**, and choose the zip.
-3. Start a new chat, upload your past exams, and say something like *"Help me cram for my probability final, I have 3 hours."*
+## You don't need to have learned it
 
-Skills need code execution to be turned on in your settings. See Anthropic's guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+Review Fast assumes you're seeing every topic for the first time. Each lesson starts from the smallest example that makes the idea obvious, and defines every new term in a few words. You should be able to answer the first question from the lesson alone, without going back to the slides.
 
-### ChatGPT, Gemini, DeepSeek, Kimi and others
-
-1. Open [`prompt.md`](prompt.md) and copy everything in it.
-2. Paste it as the first message of a new chat. Or, to reuse it, paste it into the instructions of a Custom GPT, Gem or project.
-3. Upload your course files and tell it how much time you have.
+Everything is aimed at the exam: how a question type is worded, the method that solves it, and the trap that costs points.
 
 ## What to upload
 
-| Material | Needed? | What it's used for |
+| | What | Why |
 |---|---|---|
-| Past exams, practice exams, quizzes, homework | **Yes** | Deciding what to teach: which question types come up and how many points they're worth |
-| Answer keys | Strongly recommended | Checking the coach's answers |
-| Lecture slides or textbook chapters | Optional | Matching your course's notation and definitions |
-| Graded homework with grader comments | Optional | Learning where you lose points when writing up answers |
+| **Required** | Past exams, or exam-style questions: homework, quizzes, practice problems | These decide what to teach: which question types come up, and how many points each one is worth |
+| Optional | Textbook chapters or lecture slides | So the lessons use your course's notation and definitions |
 
-Without past exams the coach has to guess the question types, so the plan is less accurate.
+That's all it needs. Answer keys help it check its own answers.
 
-## Commands
+## What it looks like
 
-You don't need any special syntax. Just talk to it. These words are worth knowing:
+```
+Type 1/12 · "At least one" via the complement
 
-- **go**: start, after you've checked the exam map
-- **I don't get it**: it re-teaches the type with an even simpler example (this doesn't count as a wrong answer)
-- **skip**: move on to the next type
-- **sprint**: jump to the final round of weak types and trap questions
-- **last minute**: for when you have under ~45 minutes. No lessons: one question each on the top 5 types, then trap questions
-- **formulas don't show**: it switches to plain-text math like `(5/6)^4`
+Flip a coin 3 times. What's the chance of at least one head?
+There are 8 equally likely outcomes, and only TTT has no heads.
+So the answer is 1 − 1/8 = 7/8.
 
-## Why it's built this way
+Rule: for "at least one", find the chance of none, then subtract it from 1.
 
-- **Past exams decide what to teach.** Most AI study tools summarize your notes. Review Fast starts from what the exam asks.
-- **Example first, formula last.** A worked case with real numbers makes the rule obvious. Then the formula is just a shortcut.
-- **One question at a time.** Short lessons and immediate testing beat long explanations, especially on a phone.
-- **Checked answers.** Before posting a question, the coach solves it, then checks the answer a second, independent way. If the two disagree, it rewrites the question.
+Question 1
+You roll a fair die 4 times. What's the chance of at least one 6?
 
-## Scope
+> 1-(5/6)^4
 
-Review Fast is for **STEM problem-solving courses**: math, statistics, probability, CS theory and programming, physics, chemistry, engineering, and quantitative economics. It isn't designed for essay-based or memorization-heavy courses.
+✅ Correct. Four misses in a row is (5/6)^4 ≈ 0.48, so the answer is about 0.52.
 
-## Limits
+Progress: 1/12 types · ~12% of exam points covered · ~2h51m left
+```
 
-- AI can still make mistakes. When your answer and the coach's answer disagree, check the answer key or ask your TA.
-- The points percentages are estimates from your past exams. They are not a guarantee of what this year's exam will ask.
-- 3 hours won't replace a semester of studying. What it gives you is the best use of the 3 hours you have.
+You can type answers as expressions like `1-(5/6)^4` or `C(10,3)`. See a [full sample session](examples/sample-session.md), including a wrong answer and a strategy card.
+
+## Install
+
+**Claude**
+
+1. Download [`review-fast.zip`](review-fast.zip).
+2. In Claude, go to **Customize → Skills**, click **+**, then **Create skill → Upload a skill**, and choose the zip.
+3. Start a new chat, upload your files, and say: *"Help me cram for my final. I have 3 hours."*
+
+Skills need code execution to be turned on. See [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+**ChatGPT, Gemini, DeepSeek and others**
+
+Copy everything in [`prompt.md`](prompt.md), paste it as your first message, then upload your files.
+
+## Good to know
+
+- **Words it understands:** `go` (start), `I don't get it` (re-teach it more simply), `skip`, `sprint` (jump to a final round of your weak types and trap questions), `last minute` (for when you have under ~45 minutes).
+- **STEM only:** math, statistics, CS, physics, chemistry, engineering, and other problem-solving courses.
+- **AI can make mistakes.** The coach solves every question twice before posting it, but if its answer disagrees with your answer key, trust the key.
 
 ## Contributing
 
-The whole product is one file: [`review-fast/SKILL.md`](review-fast/SKILL.md). After you edit it, run `./scripts/build.sh` to regenerate `prompt.md` and `review-fast.zip`.
-
-The most useful contributions are real-session reports: which course it was, what went well, and where the coach was too long, too slow or wrong. Please open an issue.
+The whole product is one file: [`review-fast/SKILL.md`](review-fast/SKILL.md). After you edit it, run `./scripts/build.sh` to regenerate `prompt.md` and `review-fast.zip`. Reports from real exam sessions are the most useful issues you can open.
 
 ## License
 
