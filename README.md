@@ -60,6 +60,7 @@ Rule: for "at least one", find the chance of none, then subtract it from 1.
 
 Question 1 · basic
 You roll a fair die 4 times. What's the chance of at least one 6?
+(Hint: the chance one roll isn't a 6 is 5/6.)
 
 > 1-(5/6)^4
 
@@ -68,7 +69,7 @@ You roll a fair die 4 times. What's the chance of at least one 6?
 Question 2 · exam level
 ...
 
-Progress: Round 1 · 0/8 types · 0% of exam points covered · ~2h57m left
+Round 1 · 0/8 · 0% covered · ~2h57m left
 ```
 
 You can type answers as expressions like `1-(5/6)^4` or `C(10,3)`. See a [full sample session](examples/sample-session.md), including a wrong answer and a strategy card.

@@ -40,9 +40,10 @@ Formula: P(at least one) = 1 − (1 − p)^n. Here p = 1/2 (a flip misses) and n
 
 Question 1 · basic
 You roll a fair die 4 times. What's the probability you get at least one 6?
+(Hint: the chance one roll isn't a 6 is 5/6.)
 Type your answer. Expressions like 1-(5/6)^4 or C(10,3) are fine.
 
-Progress: Round 1 · 1/8 types · ~10% of exam points covered · weak: 0 · ~2h49m of plan left
+Round 1 · 1/8 · 10% covered · ~2h49m left
 
 ---
 
@@ -54,9 +55,9 @@ Progress: Round 1 · 1/8 types · ~10% of exam points covered · weak: 0 · ~2h4
 
 Question 2 · exam level
 A quiz has 10 true/false questions. You guess every answer at random, and each guess is right with chance 1/2, independently. What's the probability you get at least one question right?
-Type your answer. Expressions like 1-(5/6)^4 or C(10,3) are fine.
+Type your answer.
 
-Progress: Round 1 · 1/8 types · ~10% of exam points covered · weak: 0 · ~2h49m of plan left
+Round 1 · 1/8 · 10% covered · ~2h49m left
 
 ---
 
@@ -76,9 +77,10 @@ Formula: P(A | B) = P(A)·P(B | A) / P(B). Here A = sick and B = positive: (0.01
 
 Question 1 · basic
 2% of emails are spam. A filter flags 95% of spam emails and 5% of normal emails. An email is flagged. What's the probability it's spam?
-Type your answer. Expressions like 1-(5/6)^4 or C(10,3) are fine.
+(Hint: picture 1,000 emails and count the flagged ones.)
+Type your answer.
 
-Progress: Round 1 · 2/8 types · ~22% of exam points covered · weak: 0 · ~2h43m of plan left
+Round 1 · 2/8 · 22% covered · ~2h43m left
 
 ---
 
@@ -90,9 +92,10 @@ Progress: Round 1 · 2/8 types · ~22% of exam points covered · weak: 0 · ~2h4
 
 Question 2 · basic
 10% of parts from a factory are defective. An inspector flags 80% of defective parts and 10% of good parts. A part is flagged. What's the probability it's defective?
-Type your answer. Expressions like 1-(5/6)^4 or C(10,3) are fine.
+(Hint: picture 100 parts.)
+Type your answer.
 
-Progress: Round 1 · 2/8 types · ~22% of exam points covered · weak: 0 · ~2h43m of plan left
+Round 1 · 2/8 · 22% covered · ~2h43m left
 
 ---
 
