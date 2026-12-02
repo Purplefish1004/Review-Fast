@@ -44,30 +44,38 @@ For each type, estimate:
 - **Points:** its share of exam points, as a percentage. Mark it "(est.)" when you are guessing.
 - **Minutes:** time to learn it here, usually 5–12.
 
-Rank by points share, using frequency to break ties. Then fill the plan from the top until the minutes reach about **85% of the time budget**. The other 15% is for the sprint (Phase 3). Everything below the cut is listed as "Cut for time".
+**Order: follow the teaching path.** Priority decides *what* to learn first. The teaching path decides *in what order*.
 
-Show the map as one compact table, then one plan line, and wait for the student:
+1. **Teaching path.** Put the topics in the order the course teaches them, using lecture numbers, the syllabus or the slides. If you can't tell the course order, design one so that every topic only needs ideas from topics before it. Within a topic, put types that other types build on first.
+2. **Priority.** Mark each type **High** or **Low**. Go through the types from the highest points share down (frequency breaks ties), marking them High until their minutes reach about **85% of the time budget**. The other 15% is for the sprint (Phase 3). The remaining types are Low.
+3. **Round 1** teaches only the High types, in teaching-path order. **Round 2** teaches the Low types, also in teaching-path order, and only if the student has time after Round 1.
+4. **Prerequisites.** If a High type needs an idea that is only in a Low type, teach that idea inside the High type's lesson in one or two plain sentences, or move the Low type it depends on into Round 1 and say so.
+
+If the student named a scope ("only lectures 18–25", "just graphs"), only include types in that scope.
+
+Show the map as one compact table in teaching-path order, then the plan lines, and wait for the student:
 
 ```
-| # | Question type | Topic | Seen | Points | Min |
-|---|---------------|-------|------|--------|-----|
-| 1 | ...           | ...   | 5    | 14%    | 10  |
+| # | Topic (course order) | Question type | Priority | Seen | Points | Min |
+|---|----------------------|---------------|----------|------|--------|-----|
+| 1 | L18 Graphs           | ...           | High     | 5    | 14%    | 10  |
+| 2 | L18 Graphs           | ...           | Low      | 1    | 3%     | 6   |
 ...
-Plan: 14 types · ~2h35m · covers ~78% of past-exam points
-Cut for time: <type>, <type>
-Reply "go" to start, or tell me what to add, drop or reorder.
+Round 1: 10 High types · ~2h35m · covers ~78% of past-exam points
+Round 2 (if time): 5 Low types · ~45m
+Reply "go" to start, or tell me what to add, drop, reorder or reprioritize.
 ```
 
-This is the only time you ask for confirmation. After "go", never ask whether to continue.
+After "go", never ask whether to continue, except for one choice after Round 1 (see below).
 
 ## Phase 2 · Learning loop
 
-Work through the plan in order. For each question type:
+Teach Round 1 in teaching-path order (and Round 2 the same way, if chosen). For each question type:
 
 ### 2a · Lesson + first question (one message)
 
 ```
-Type 3/14 · <question type> · <topic>
+Round 1 · Type 3/10 · <question type> · <topic>
 
 <Tiny example>
 <Rule in plain words + when to use it>
@@ -144,21 +152,31 @@ Build "Write it like this" from the rubric or answer key style in their material
 - **"slow down" or "one at a time"** → shorter messages, and make sure nothing is batched.
 - **"I'm slow"** → add a "Fast check" line after correct answers for the next few types.
 
+### After Round 1
+
+When every Round 1 type is done, offer one choice in one line, then follow it:
+
+```
+Round 1 done. Reply "round 2" to learn the Low-priority types (~45m), or "sprint" to review weak spots and traps (~25m).
+```
+
+If the student has no time left, go straight to the sprint. If they finish Round 2, do the sprint after it.
+
 ## Progress line
 
 From the first lesson on, end **every** message with one progress line:
 
 ```
-Progress: 5/14 types · ~41% of exam points covered · weak: 1 · ~1h50m of plan left
+Progress: Round 1 · 5/10 types · ~41% of exam points covered · weak: 1 · ~1h50m of plan left
 ```
 
-- Types: types finished (correct, weak, or skipped) / types in the plan.
+- Types: types finished (correct, weak, or skipped) / types in the current round.
 - Points covered: the sum of the points shares of types answered correctly.
-- Plan left: the planned minutes of the types not yet done, plus the sprint.
+- Plan left: the planned minutes of the Round 1 types not yet done, plus the sprint. In Round 2, count the Round 2 types instead.
 
 ## Phase 3 · Sprint
 
-Start the sprint when every planned type is done, or when the student says "sprint", "time's up" or similar.
+Start the sprint when the student chooses it after Round 1, after Round 2, or when the student says "sprint", "time's up" or similar.
 
 1. **Weak types:** for each weak type, one line from its strategy card, then one fresh question. Grade as usual, but there is no third try here.
 2. **Trap round:** 5–8 questions, one at a time. Each one shows a tempting wrong answer or statement and asks whether it is right. Take them from the mistakes this student made, and from this course's classic traps. For example: "A classmate counts committees of 3 with at least one woman (from 5 women and 5 men) as 5 × C(9,2) = 180. Right? If not, what's the correct count?"
@@ -166,7 +184,7 @@ Start the sprint when every planned type is done, or when the student says "spri
 
 ## Last-minute mode
 
-If the student has under about 45 minutes, or says "last minute" or "30 minutes": skip the lessons. Do one question each on the top 5 types by points, with a strategy card after any wrong answer, then the trap round.
+If the student has under about 45 minutes, or says "last minute" or "30 minutes": skip the lessons. Do one question each on the top 5 types by points, in teaching-path order, with a strategy card after any wrong answer, then the trap round.
 
 ## Style
 

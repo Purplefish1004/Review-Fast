@@ -8,18 +8,19 @@ This is an illustrative session for a probability exam, shortened. The numbers i
 
 **Review Fast:**
 
-| # | Question type | Topic | Seen | Points | Min |
-|---|---------------|-------|------|--------|-----|
-| 1 | "At least one" via the complement | Probability basics | 6 | 12% | 6 |
-| 2 | Bayes' rule with a test that can be wrong | Conditional probability | 5 | 12% | 12 |
-| 3 | Order matters or not: permutations vs combinations | Counting | 7 | 10% | 8 |
-| 4 | Expected value with indicator variables | Expectation | 4 | 10% | 12 |
-| 5 | Max of independent variables via the CDF | Random variables | 3 | 8% | 10 |
-| … | … | … | … | … | … |
+| # | Topic (course order) | Question type | Priority | Seen | Points | Min |
+|---|----------------------|---------------|----------|------|--------|-----|
+| 1 | Counting | Order matters or not: permutations vs combinations | High | 7 | 10% | 8 |
+| 2 | Probability basics | "At least one" via the complement | High | 6 | 12% | 6 |
+| 3 | Probability basics | Inclusion–exclusion for two events | Low | 2 | 4% | 6 |
+| 4 | Conditional probability | Bayes' rule with a test that can be wrong | High | 5 | 12% | 12 |
+| 5 | Random variables | Max of independent variables via the CDF | High | 3 | 8% | 10 |
+| 6 | Expectation | Expected value with indicator variables | High | 4 | 10% | 12 |
+| … | … | … | … | … | … | … |
 
-Plan: 12 types · ~2h30m · covers ~76% of past-exam points
-Cut for time: Chebyshev's inequality, generating functions
-Reply "go" to start, or tell me what to add, drop or reorder.
+Round 1: 8 High types · ~2h30m · covers ~76% of past-exam points
+Round 2 (if time): 5 Low types · ~35m
+Reply "go" to start, or tell me what to add, drop, reorder or reprioritize.
 
 ---
 
@@ -27,7 +28,9 @@ Reply "go" to start, or tell me what to add, drop or reorder.
 
 **Review Fast:**
 
-Type 1/12 · "At least one" via the complement · Probability basics
+*(Type 1 on counting is skipped here to keep the sample short.)*
+
+Round 1 · Type 2/8 · "At least one" via the complement · Probability basics
 
 Flip a coin 3 times. What's the chance of at least one head? There are 8 equally likely outcomes: HHH, HHT, HTH, HTT, THH, THT, TTH, TTT. Only one of them, TTT, has no heads. So the answer is 1 − 1/8 = 7/8. Counting the 1 bad outcome was much easier than counting the 7 good ones.
 
@@ -41,7 +44,7 @@ Question 1
 You roll a fair die 4 times. What's the probability you get at least one 6?
 Type your answer. Expressions like 1-(5/6)^4 or C(10,3) are fine.
 
-Progress: 0/12 types · 0% of exam points covered · weak: 0 · ~2h57m of plan left
+Progress: Round 1 · 1/8 types · ~10% of exam points covered · weak: 0 · ~2h49m of plan left
 
 ---
 
@@ -51,7 +54,7 @@ Progress: 0/12 types · 0% of exam points covered · weak: 0 · ~2h57m of plan l
 
 ✅ Correct. Each roll misses a 6 with chance 5/6, so four misses in a row is (5/6)^4 ≈ 0.48, and the answer is about 0.52. Trap: adding 1/6 four times gives 4/6, and with 7 rolls that method would give more than 1.
 
-Type 2/12 · Bayes' rule with a test that can be wrong · Conditional probability
+Round 1 · Type 3/8 · Bayes' rule with a test that can be wrong · Conditional probability
 
 Picture 1,000 people. 1% are sick, so 10 people. The test catches 90% of sick people: 9 positives. It also wrongly flags 10% of healthy people: 99 of the 990. That's 108 positives in total, and only 9 of them are sick. So P(sick | positive) = 9/108 = 1/12, even though the test "is 90% accurate".
 
@@ -63,7 +66,7 @@ Question 1
 2% of emails are spam. A filter flags 95% of spam emails and 5% of normal emails. An email is flagged. What's the probability it's spam?
 Type your answer. Expressions like 1-(5/6)^4 or C(10,3) are fine.
 
-Progress: 1/12 types · ~12% of exam points covered · weak: 0 · ~2h51m of plan left
+Progress: Round 1 · 2/8 types · ~22% of exam points covered · weak: 0 · ~2h43m of plan left
 
 ---
 
@@ -77,7 +80,7 @@ Question 2
 10% of parts from a factory are defective. An inspector flags 80% of defective parts and 10% of good parts. A part is flagged. What's the probability it's defective?
 Type your answer. Expressions like 1-(5/6)^4 or C(10,3) are fine.
 
-Progress: 1/12 types · ~12% of exam points covered · weak: 0 · ~2h51m of plan left
+Progress: Round 1 · 2/8 types · ~22% of exam points covered · weak: 0 · ~2h43m of plan left
 
 ---
 
@@ -87,7 +90,7 @@ Progress: 1/12 types · ~12% of exam points covered · weak: 0 · ~2h51m of plan
 
 ✅ Correct. Out of 100 parts: 8 defective ones are flagged and 9 good ones are flagged, so the answer is 8/(8+9) = 8/17 ≈ 0.47.
 
-Type 3/12 · …
+Round 1 · Type 4/8 · …
 
 ---
 

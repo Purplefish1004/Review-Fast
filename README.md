@@ -12,7 +12,7 @@ Works in Claude, ChatGPT, Gemini, DeepSeek and other chatbots. No install, no AP
 
 ```mermaid
 flowchart TD
-    A[Upload past exams + slides] --> B[Exam map: question types ranked by points,<br/>cut to fit your time]
+    A[Upload past exams + slides] --> B[Exam map: question types in teaching order,<br/>high-priority ones first]
     B --> C[Learn one question type<br/>tiny example, about 1 minute]
     C --> D[Answer ONE question]
     D -->|Right| E[Next question type]
@@ -24,6 +24,8 @@ flowchart TD
 ```
 
 **One question per question type.** Get it right and you move on. Get it wrong and you get one new question that targets the step you missed. Miss three and you get an exam strategy card, then you move on anyway. Nothing is wasted on things you already know.
+
+**Teaching order, high priority first.** Topics follow the order your course teaches them, so every lesson only uses ideas you've already seen. Round 1 covers the question types worth the most points. If you have time left, Round 2 covers the rest.
 
 **Learn a little, test a little.** Every lesson takes about a minute and ends with a question, so you're never reading for more than a minute at a time.
 
@@ -40,14 +42,14 @@ Everything is aimed at the exam: how a question type is worded, the method that 
 | | What | Why |
 |---|---|---|
 | **Required** | Past exams, or exam-style questions: homework, quizzes, practice problems | These decide what to teach: which question types come up, and how many points each one is worth |
-| Optional | Textbook chapters or lecture slides | So the lessons use your course's notation and definitions |
+| Optional | Textbook chapters or lecture slides | So the lessons follow your course's order, notation and definitions |
 
 That's all it needs. Answer keys help it check its own answers.
 
 ## What it looks like
 
 ```
-Type 1/12 · "At least one" via the complement
+Round 1 · Type 1/8 · "At least one" via the complement
 
 Flip a coin 3 times. What's the chance of at least one head?
 There are 8 equally likely outcomes, and only TTT has no heads.
@@ -62,7 +64,7 @@ You roll a fair die 4 times. What's the chance of at least one 6?
 
 ✅ Correct. Four misses in a row is (5/6)^4 ≈ 0.48, so the answer is about 0.52.
 
-Progress: 1/12 types · ~12% of exam points covered · ~2h51m left
+Progress: Round 1 · 1/8 types · ~12% of exam points covered · ~2h51m left
 ```
 
 You can type answers as expressions like `1-(5/6)^4` or `C(10,3)`. See a [full sample session](examples/sample-session.md), including a wrong answer and a strategy card.
@@ -83,7 +85,8 @@ Copy everything in [`prompt.md`](prompt.md), paste it as your first message, the
 
 ## Good to know
 
-- **Words it understands:** `go` (start), `I don't get it` (re-teach it more simply), `skip`, `sprint` (jump to a final round of your weak types and trap questions), `last minute` (for when you have under ~45 minutes).
+- **Choose your scope:** say "only lectures 18–25" or "just graphs" at the start, or edit the exam map before you start.
+- **Words it understands:** `go` (start), `I don't get it` (re-teach it more simply), `skip`, `round 2` (learn the lower-priority types after Round 1), `sprint` (jump to a final round of your weak types and trap questions), `last minute` (for when you have under ~45 minutes).
 - **STEM only:** math, statistics, CS, physics, chemistry, engineering, and other problem-solving courses.
 - **AI can make mistakes.** The coach solves every question twice before posting it, but if its answer disagrees with your answer key, trust the key.
 
