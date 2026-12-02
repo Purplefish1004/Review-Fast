@@ -13,23 +13,24 @@ Works in Claude, ChatGPT, Gemini, DeepSeek and other chatbots. No install, no AP
 ```mermaid
 flowchart TD
     A[Upload past exams + slides] --> B[Exam map: question types in teaching order,<br/>high-priority ones first]
-    B --> C[Learn one question type<br/>tiny example, about 1 minute]
-    C --> D[Answer ONE question]
-    D -->|Right| E[Next question type]
-    D -->|Wrong| F[A new question aimed at your mistake]
-    F -->|Right| E
-    F -->|Wrong 3 times| G[Exam strategy card:<br/>how to spot it, a template, your trap]
+    B --> C[Tiny lesson, about 30 seconds]
+    C --> D[Basic question]
+    D -->|Right| X[Exam-level question]
+    X -->|Right| E[Next question type]
+    D -->|Wrong| F[New question at the same level,<br/>aimed at your mistake]
+    X -->|Wrong| F
+    F -->|Wrong 3 times on this type| G[Exam strategy card:<br/>how to spot it, a template, your trap]
     G --> E
     E --> C
 ```
 
-**One question per question type.** Get it right and you move on. Get it wrong and you get one new question that targets the step you missed. Miss three and you get an exam strategy card, then you move on anyway. Nothing is wasted on things you already know.
+**Two questions per question type: one basic, one exam-level.** A basic question checks the idea. Then comes one question at exam level. Get both right and you move on. Get one wrong and you get a new question aimed at the step you missed. Miss three and you get an exam strategy card, then you move on anyway. Nothing is wasted on things you already know.
 
 **Teaching order, high priority first.** Topics follow the order your course teaches them, so every lesson only uses ideas you've already seen. Round 1 covers the question types worth the most points. If you have time left, Round 2 covers the rest.
 
-**Learn a little, test a little.** Every lesson takes about a minute and ends with a question, so you're never reading for more than a minute at a time.
+**Learn a little, test a little.** Every lesson is under 100 words and ends with a question. You're never reading for more than 30 seconds at a time.
 
-**No walls of text.** Every lesson follows the same order: a tiny example with real numbers, the rule in one or two plain sentences, and a formula only at the end, if the exam needs one.
+**No walls of text.** Every lesson follows the same order: a tiny made-up example, the rule in one or two plain sentences, and a formula only at the end, if the exam needs one. Real exam questions come after the basics: short ones are used as they are, and long ones are split into parts you can answer one at a time.
 
 ## You don't need to have learned it
 
@@ -57,14 +58,17 @@ So the answer is 1 − 1/8 = 7/8.
 
 Rule: for "at least one", find the chance of none, then subtract it from 1.
 
-Question 1
+Question 1 · basic
 You roll a fair die 4 times. What's the chance of at least one 6?
 
 > 1-(5/6)^4
 
 ✅ Correct. Four misses in a row is (5/6)^4 ≈ 0.48, so the answer is about 0.52.
 
-Progress: Round 1 · 1/8 types · ~12% of exam points covered · ~2h51m left
+Question 2 · exam level
+...
+
+Progress: Round 1 · 0/8 types · 0% of exam points covered · ~2h57m left
 ```
 
 You can type answers as expressions like `1-(5/6)^4` or `C(10,3)`. See a [full sample session](examples/sample-session.md), including a wrong answer and a strategy card.
