@@ -1,6 +1,6 @@
 # Review Fast
 
-### Learn a semester of STEM in the 3 hours before your exam.
+### Learn a semester of STEM in the time you have before your exam: 3 hours or 3 days.
 
 Upload your past exams and slides. Review Fast teaches **only what the exam tests**, one tiny lesson and one question at a time. It works even if you've never learned the material.
 
@@ -28,7 +28,7 @@ flowchart TD
 
 **Teaching order, high priority first.** Topics follow the order your course teaches them, so every lesson only uses ideas you've already seen. Round 1 covers the question types worth the most points. If you have time left, Round 2 covers the rest.
 
-**Learn a little, test a little.** Every lesson is under 100 words and ends with a question. You're never reading for more than 30 seconds at a time.
+**Learn a little, test a little.** Every lesson is short (usually 60–120 words) and ends with a question. It gets longer only when an idea needs more steps or you ask for more detail, and shorter when you're tired.
 
 **No walls of text.** Every lesson follows the same order: a tiny made-up example, the rule in one or two plain sentences, and a formula only at the end, if the exam needs one. Real exam questions come after the basics: short ones are used as they are, and long ones are split into parts you can answer one at a time.
 
@@ -90,8 +90,11 @@ Copy everything in [`prompt.md`](prompt.md), paste it as your first message, the
 
 ## Good to know
 
+- **You set the time:** one sitting ("2 hours") or study blocks over several days ("10 blocks of 30 minutes today, half a day before the exam"). After each block it adjusts the plan, and it can keep a progress note so you pick up exactly where you stopped.
 - **Choose your scope:** say "only lectures 18–25" or "just graphs" at the start, or edit the exam map before you start.
-- **Words it understands:** `go` (start), `I don't get it` (re-teach it more simply), `skip`, `round 2` (learn the lower-priority types after Round 1), `sprint` (jump to a final round of your weak types and trap questions), `last minute` (for when you have under ~45 minutes).
+- **Exam traps from your answer keys:** it pulls out the conventions your graders rely on (and facts like what a method returns) and flags them with ⚠️.
+- **Words it understands:** `go` (start), `I don't get it` (re-teach it more simply), `too hard` (break the question into one-word steps), `more detail` (longer, more spacious explanations), `later` (save a question to redo in the sprint), `in bed` (short answers, no code), `skip`, `round 2` (learn the lower-priority types after Round 1), `sprint` (jump to a final round of your weak types and trap questions), `last minute` (for when you have under ~45 minutes).
+- **Coding questions:** it starts from your course's own template code, has you fill in a line or two at a time, and suggests 1–2 easy LeetCode problems afterward.
 - **STEM only:** math, statistics, CS, physics, chemistry, engineering, and other problem-solving courses.
 - **AI can make mistakes.** The coach solves every question twice before posting it, but if its answer disagrees with your answer key, trust the key.
 
